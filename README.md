@@ -12,6 +12,8 @@ Senior software engineer focused on **data acquisition and data platforms**: lar
 - A roughly 10-billion-token multilingual cleaning process
 - LLMs in production: crawl-difficulty assessment for new sources and structured metadata generation
 
+📐 **Architecture write-up:** [Building a large-scale web crawler: three hard problems](ARCHITECTURE.md)
+
 **Insight-X** — cross-lingual monitoring and analysis platform
 - Collects and normalizes economic and financial web discussions
 - RAG-style retrieval: chunking, multilingual `bge-m3` embeddings, Qdrant/pgvector, hybrid BM25 (Meilisearch) + vector search merged with Reciprocal Rank Fusion
